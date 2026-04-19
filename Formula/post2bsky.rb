@@ -5,21 +5,21 @@
 class Post2bsky < Formula
   desc "Terminal TUI app to post to Bluesky"
   homepage "https://github.com/lCyou/zenn-post2bsky"
-  version "0.0.2"
+  version "0.0.3"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/lCyou/zenn-post2bsky/releases/download/v0.0.2/zenn-post2bsky_darwin_amd64.tar.gz"
-      sha256 "9930738a5eb721537daf8d380007f6648f9131b88ce23bdb02640c3831598c3a"
+      url "https://github.com/lCyou/zenn-post2bsky/releases/download/v0.0.3/zenn-post2bsky_darwin_amd64.tar.gz"
+      sha256 "9967604b06c9ba1195822bc9385cb31386994d30e572e5ef49b33d7b8c9d279b"
 
       define_method(:install) do
         bin.install "post2bsky"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/lCyou/zenn-post2bsky/releases/download/v0.0.2/zenn-post2bsky_darwin_arm64.tar.gz"
-      sha256 "bae3264de1c6a44bfdbfcbab6c1677ddbd3e59fbd8170b75ffe258c545896e24"
+      url "https://github.com/lCyou/zenn-post2bsky/releases/download/v0.0.3/zenn-post2bsky_darwin_arm64.tar.gz"
+      sha256 "f457ac185608427d00b3b56f777c1540cab9bb29a9141e54d84f9c986b5de998"
 
       define_method(:install) do
         bin.install "post2bsky"
@@ -29,15 +29,15 @@ class Post2bsky < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/lCyou/zenn-post2bsky/releases/download/v0.0.2/zenn-post2bsky_linux_amd64.tar.gz"
-      sha256 "1dfde798e692331bb19516823a34385d3a5f718b7f9d7a6a137e843f9ced5eca"
+      url "https://github.com/lCyou/zenn-post2bsky/releases/download/v0.0.3/zenn-post2bsky_linux_amd64.tar.gz"
+      sha256 "b2a9aad1c68b0acbc64cf56d694784412a57d10cada9a1748ed04b098a77cb73"
       define_method(:install) do
         bin.install "post2bsky"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/lCyou/zenn-post2bsky/releases/download/v0.0.2/zenn-post2bsky_linux_arm64.tar.gz"
-      sha256 "f6dabc42e1112bb7aed57b80cbe6fda7059bb07c025065e8a86b6eb56a270422"
+      url "https://github.com/lCyou/zenn-post2bsky/releases/download/v0.0.3/zenn-post2bsky_linux_arm64.tar.gz"
+      sha256 "744e7b1cd49ab77f382d0028656541f1ced253b87ba74412d5e677bc51cef00b"
       define_method(:install) do
         bin.install "post2bsky"
       end
